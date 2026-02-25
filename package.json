@@ -1,5 +1,5 @@
 {
-  "name": "@ttab/elephant-tt-api",
+  "name": "@dimelords/elephant-tt-api",
   "private": false,
   "license": "MIT",
   "version": "0.1.8",
@@ -18,11 +18,11 @@
     "./package.json": "./package.json"
   },
   "publishConfig": {
-    "registry": "https://npm.pkg.github.com/ttab"
+    "registry": "https://npm.pkg.github.com"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ttab/elephant-tt-api-npm.git"
+    "url": "git+https://github.com/dimelords/elephant-tt-api-npm.git"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
